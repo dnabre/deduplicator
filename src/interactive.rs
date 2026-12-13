@@ -56,15 +56,16 @@ impl Interactive {
     }
 
     pub fn scan_group_confirmation() -> Result<bool> {
-        print!("\nconfirm? [y/N]: ");
-        std::io::stdout().flush()?;
-        let mut user_input = String::new();
-        io::stdin().read_line(&mut user_input)?;
+        return Ok(true);
+        // print!("\nconfirm? [y/N]: ");
+        // std::io::stdout().flush()?;
+        // let mut user_input = String::new();
+        // io::stdin().read_line(&mut user_input)?;
 
-        match user_input.trim() {
-            "Y" | "y" => Ok(true),
-            _ => Ok(false),
-        }
+        // match user_input.trim() {
+        //     "Y" | "y" => Ok(true),
+        //     _ => Ok(false),
+        // }
     }
 
     pub fn scan_group_instruction() -> Result<String> {
